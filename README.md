@@ -34,7 +34,13 @@
 
 <p align="center">Roll the glizzy with the hands you are wearing, redrawn in game to match your skin.<br>Hold <kbd>G</kbd> for the left hand, <kbd>H</kbd> for the right, or both.</p>
 
+<p align="center"><img src="img/roll-negative.gif" width="640" alt="The Climber and the Inverted Climber rolling a glizzy"></p>
+
+<p align="center"><img src="img/roll-skins.gif" width="640" alt="Experienced, Bloodied and Wraps hands"></p>
+
 <p align="center"><img src="img/roll-game.gif" width="640" alt="Roll Anything in action"></p>
+
+<p align="center"><b>Help wanted:</b> wraps still look liquid when the hand turns, because the game only has flat drawings of the hand and the mod has to guess the rest.<br>The details are on the <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/">mod page</a>. Ideas and screenshots go to <a href="https://github.com/davidsuarko-droid/white-knuckle-mods/issues">issues</a>.</p>
 
 <p align="center">
   <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/"><img src="img/btn-get.png" height="36" alt="Get Roll Anything"></a>
