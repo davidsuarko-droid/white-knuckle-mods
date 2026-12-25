@@ -1,61 +1,97 @@
-<h1 align="center">White Knuckle mods</h1>
-<p align="center">Hands, a hammer and a voice for <b>White Knuckle</b>, by Siipi_digital</p>
+<p align="center"><img src="img/main.png" alt="White Knuckle mods, fan mods by Siipi_digital"></p>
+
+<p align="center">Five small mods for <b>White Knuckle</b>: new hands, a silly hammer and a voice.<br>Take one, or wear them all at once.</p>
+
+<p align="center">
+  <a href="#roll-anything"><img src="img/tile-roll.png" width="18%" alt="Roll Anything"></a>
+  <a href="#little-joe"><img src="img/tile-joe.png" width="18%" alt="Little Joe"></a>
+  <a href="#color-anything-hands"><img src="img/tile-color.png" width="18%" alt="Color Anything: Hands"></a>
+  <a href="#anime-girl-hands"><img src="img/tile-hands.png" width="18%" alt="Anime Girl Hands"></a>
+  <a href="#anime-girl-voice"><img src="img/tile-voice.png" width="18%" alt="Anime Girl Voice"></a>
+</p>
+
+<br>
 
 ## Roll Anything
 
-[![Roll Anything](img/roll.png)](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/)
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/"><img src="img/roll.png" alt="Roll Anything"></a></p>
 
-Roll the glizzy with the hands you are wearing. Hold <kbd>G</kbd> for the left hand, <kbd>H</kbd> for the right, or both.
+<p align="center">Roll the glizzy with the hands you are wearing, redrawn in game to match your skin.<br>Hold <kbd>G</kbd> for the left hand, <kbd>H</kbd> for the right, or both.</p>
 
-![Rolling in game](img/roll-game.gif)
+<p align="center"><img src="img/roll-game.gif" width="640" alt="Roll Anything in action"></p>
 
-**[Get it on Thunderstore](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/)**
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Roll_Anything/"><img src="img/btn-get.png" height="36" alt="Get Roll Anything"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Roll_Anything?style=flat-square&label=version&color=be3228" alt="Version"></p>
+
+<br>
 
 ## Little Joe
 
-[![Little Joe](img/joe.png)](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Little_Joe/)
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Little_Joe/"><img src="img/joe.png" alt="Little Joe"></a></p>
 
-A toy squeaky hammer that takes its job seriously. It squeaks on every hit, enemies included.
+<p align="center">A toy squeaky hammer that takes its job seriously.<br>It squeaks on every hit, enemies included. Damage is unchanged, dignity is not.</p>
 
-![Little Joe hits](img/joe-hits.gif)
+<p align="center"><img src="img/joe-hits.gif" width="640" alt="Little Joe in action"></p>
 
-**[Get it on Thunderstore](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Little_Joe/)** · [Watch with sound](img/joe-sound.mp4)
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Little_Joe/"><img src="img/btn-get.png" height="36" alt="Get Little Joe"></a>
+  <a href="img/joe-sound.mp4"><img src="img/btn-watch.png" height="36" alt="Watch with sound"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Little_Joe?style=flat-square&label=version&color=be3228" alt="Version"></p>
+
+<br>
 
 ## Color Anything: Hands
 
-[![Color Anything](img/color.png)](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Color_Anything_Hands/)
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Color_Anything_Hands/"><img src="img/color.png" alt="Color Anything: Hands"></a></p>
 
-Recolor skin, nails, wraps and jewelry separately, in the game's own settings panel. Skin authors can name their own parts.
+<p align="center">Skin, nails, wraps and jewelry, each in its own color, in the game's own settings panel.<br>Skin authors can name their own parts.</p>
 
-![Recoloring parts](img/color-parts.gif)
+<p align="center"><img src="img/color-parts.gif" width="640" alt="Color Anything: Hands in action"></p>
 
-**[Get it on Thunderstore](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Color_Anything_Hands/)**
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Color_Anything_Hands/"><img src="img/btn-get.png" height="36" alt="Get Color Anything: Hands"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Color_Anything_Hands?style=flat-square&label=version&color=be3228" alt="Version"></p>
+
+<br>
 
 ## Anime Girl Hands
 
-[![Anime Girl Hands](img/hands.png)](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Hands/)
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Hands/"><img src="img/hands.png" alt="Anime Girl Hands"></a></p>
 
-One hand skin with long nails and four presets: plain, jewelry, wraps, or both.
+<p align="center">Long nails and four presets: plain, jewelry, wraps, or both.<br>Pairs well with Color Anything.</p>
 
-![Presets](img/hands-presets.png)
+<p align="center"><img src="img/hands-presets.png" width="640" alt="Anime Girl Hands in action"></p>
 
-**[Get it on Thunderstore](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Hands/)**
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Hands/"><img src="img/btn-get.png" height="36" alt="Get Anime Girl Hands"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Anime_Girl_Hands?style=flat-square&label=version&color=be3228" alt="Version"></p>
+
+<br>
 
 ## Anime Girl Voice
 
-[![Anime Girl Voice](img/voice.png)](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Voice/)
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Voice/"><img src="img/voice.png" alt="Anime Girl Voice"></a></p>
 
-She jumps, she grabs, she falls, and you hear all of it.
+<p align="center">She jumps, she grabs, she falls, and you hear all of it.</p>
 
-**[Get it on Thunderstore](https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Voice/)** · [Listen to the voice](img/voice-sound.mp4)
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Anime_Girl_Voice/"><img src="img/btn-get.png" height="36" alt="Get Anime Girl Voice"></a>
+  <a href="img/voice-sound.mp4"><img src="img/btn-listen.png" height="36" alt="Listen to the voice"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Anime_Girl_Voice?style=flat-square&label=version&color=be3228" alt="Version"></p>
+
+<br>
 
 ## Inspired by
 
-- [GlizzySpin](https://thunderstore.io/c/white-knuckle/p/Ikeiwa/GlizzySpin/) by Ikeiwa
-- [ResourcefulHands](https://thunderstore.io/c/white-knuckle/p/MonkSilly/ResourcefulHands/) by MonkSilly
+- [GlizzySpin](https://thunderstore.io/c/white-knuckle/p/Ikeiwa/GlizzySpin/) by Ikeiwa, the original roll
+- [ResourcefulHands](https://thunderstore.io/c/white-knuckle/p/MonkSilly/ResourcefulHands/) by MonkSilly, which showed how far hand skins can go
 
 ---
 
-Made by a human together with AI (Claude). In the sound clips, the mods' own sounds are laid over gameplay footage.
-
-Thanks to Dark Machine Games for White Knuckle. These are fan mods, not affiliated with them.
+<sub>Made by a human together with AI (Claude). In the sound clips, the mods' own sounds are laid over gameplay footage.<br>Thanks to Dark Machine Games for White Knuckle. These are fan mods, not affiliated with them.</sub>
