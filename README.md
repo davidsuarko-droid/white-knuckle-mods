@@ -1,14 +1,30 @@
 <p align="center"><img src="img/main.png" alt="White Knuckle mods, fan mods by Siipi_digital"></p>
 
-<p align="center">Five small mods for <b>White Knuckle</b>: new hands, a silly hammer and a voice.<br>Take one, or wear them all at once.</p>
+<p align="center">Six small mods for <b>White Knuckle</b>: a leech to eat, new hands, a silly hammer and a voice.<br>Take one, or wear them all at once.</p>
 
 <p align="center">
-  <a href="#roll-anything"><img src="img/tile-roll.png" width="18%" alt="Roll Anything"></a>
-  <a href="#little-joe"><img src="img/tile-joe.png" width="18%" alt="Little Joe"></a>
-  <a href="#color-anything-hands"><img src="img/tile-color.png" width="18%" alt="Color Anything: Hands"></a>
-  <a href="#anime-girl-hands"><img src="img/tile-hands.png" width="18%" alt="Anime Girl Hands"></a>
-  <a href="#anime-girl-voice"><img src="img/tile-voice.png" width="18%" alt="Anime Girl Voice"></a>
+  <a href="#rolleech"><img src="img/tile-leech.png" width="15%" alt="Rolleech"></a>
+  <a href="#roll-anything"><img src="img/tile-roll.png" width="15%" alt="Roll Anything"></a>
+  <a href="#little-joe"><img src="img/tile-joe.png" width="15%" alt="Little Joe"></a>
+  <a href="#color-anything-hands"><img src="img/tile-color.png" width="15%" alt="Color Anything: Hands"></a>
+  <a href="#anime-girl-hands"><img src="img/tile-hands.png" width="15%" alt="Anime Girl Hands"></a>
+  <a href="#anime-girl-voice"><img src="img/tile-voice.png" width="15%" alt="Anime Girl Voice"></a>
 </p>
+
+<br>
+
+## Rolleech
+
+<p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Rolleech/"><img src="img/rolleech.png" alt="Rolleech"></a></p>
+
+<p align="center">Spin the leech in rhythm, miss a beat, eat it, climb faster.<br>Scores are not sent to the leaderboards while it is installed.</p>
+
+<p align="center"><img src="img/rolleech-play.gif" width="640" alt="Rolleech in action"></p>
+
+<p align="center">
+  <a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Rolleech/"><img src="img/btn-get.png" height="36" alt="Get Rolleech"></a>
+</p>
+<p align="center"><img src="https://img.shields.io/thunderstore/v/Siipi_digital/Rolleech?style=flat-square&label=version&color=be3228" alt="Version"></p>
 
 <br>
 
@@ -47,7 +63,9 @@
 
 <p align="center"><a href="https://thunderstore.io/c/white-knuckle/p/Siipi_digital/Color_Anything_Hands/"><img src="img/color.png" alt="Color Anything: Hands"></a></p>
 
-<p align="center">Skin, nails, wraps and jewelry, each in its own color, in the game's own settings panel.<br>Skin authors can name their own parts.</p>
+<p align="center">Recolor the game's own hands and modded ones, part by part, in the game's settings panel.<br>Making a skin? Use it as a library and name your own color layers.</p>
+
+<p align="center"><img src="img/color-vanilla.gif" width="640" alt="The game's own hands, recolored"></p>
 
 <p align="center"><img src="img/color-parts.gif" width="640" alt="Color Anything: Hands in action"></p>
 
